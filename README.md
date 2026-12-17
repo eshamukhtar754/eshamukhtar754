@@ -37,4 +37,4 @@ Seeking jobs and entry-level Software Engineering opportunities to contribute, l
 
 ### 📫 Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/esha-mukhtar-2a8477382/
+- LinkedIn: https://www.linkedin.com/in/esha-mukhtar/
